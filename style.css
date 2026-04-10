@@ -1,0 +1,18 @@
+body{
+    align-items: center;
+    text-align: center;
+    background-color: aquamarine;
+}
+.css{
+    display: flexbox;
+    align-items: center;
+border: 3px solid rgb(188, 252, 252);
+border-radius: 10px;
+width: 200px;
+height: 300px;
+margin-left: 300px;
+background-color: rgb(188, 252, 252);
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
